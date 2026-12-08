@@ -35,6 +35,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/gateaux/mer-coquillages-hero.webp" fetchpriority="high">
 <link rel="stylesheet" href="style.css">
 
 <!-- Données structurées SEO local -->
@@ -83,7 +84,7 @@
 <header class="site-header">
   <div class="wrap header-inner">
     <a href="#top" class="logo">
-      <img src="assets/logo.jpg" alt="Caliza-pat, L'Audacieuse Pâtisserie" class="logo-img">
+      <img width="44" height="44" src="assets/logo-small.webp" alt="Caliza-pat, L'Audacieuse Pâtisserie" class="logo-img">
       <span class="logo-text">Caliza</span>
     </a>
     <nav class="nav" id="nav">
@@ -123,7 +124,10 @@
     <div class="carousel hero-carousel" id="heroCarousel" aria-roledescription="carrousel" data-i18n-aria="a11y.carousel" aria-label="Créations Caliza">
       <div class="carousel-viewport">
         <div class="carousel-track" id="heroTrack">
-          <!-- Slides injected by script.js -->
+          <figure class="carousel-slide" data-index="0" style="--slide-bg:url('assets/gateaux/mer-coquillages-hero.webp')">
+            <img src="assets/gateaux/mer-coquillages-hero.webp" alt="Mer &amp; coquillages" fetchpriority="high" loading="eager">
+            <figcaption>Mer &amp; coquillages</figcaption>
+          </figure>
         </div>
         <button type="button" class="carousel-btn carousel-prev" id="heroPrev" data-i18n-aria="a11y.prevPhoto" aria-label="Photo précédente">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -322,7 +326,7 @@
   <section id="apropos" class="section">
     <div class="wrap about-grid">
       <div class="about-deco">
-        <img src="assets/gateaux/coeur-fraises-fleurs.jpg" data-i18n-alt="about.imgAlt" alt="Création Caliza : gâteau cœur, fraises et fleurs fraîches">
+        <img loading="lazy" decoding="async" src="assets/gateaux/coeur-fraises-fleurs-small.webp" data-i18n-alt="about.imgAlt" alt="Création Caliza : gâteau cœur, fraises et fleurs fraîches">
       </div>
       <div>
         <p class="eyebrow" data-i18n="about.eyebrow">L'atelier</p>
@@ -401,7 +405,7 @@
 <footer class="site-footer">
   <div class="wrap footer-inner">
     <div class="footer-brand">
-      <img src="assets/logo.jpg" alt="Caliza-pat" class="logo-img">
+      <img width="44" height="44" src="assets/logo-small.webp" alt="Caliza-pat" class="logo-img">
       <span class="logo-text">Caliza</span>
       <p data-i18n="footer.tagline">Pâtisserie artisanale sur mesure. Braine-le-Château, Belgique.</p>
     </div>

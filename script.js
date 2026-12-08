@@ -342,11 +342,12 @@
       track.innerHTML = featured
         .map(function (cake, i) {
           var copy = cakeCopy(cake.id);
+          var heroImg = i === 0 && cake.id === "mer-coquillages" ? "assets/gateaux/mer-coquillages-hero.webp" : cake.img;
           return (
             '<figure class="carousel-slide" data-index="' + i +
-            '" style="--slide-bg:url(&quot;' + cake.img + '&quot;)">' +
-            '<img src="' + cake.img + '" alt="' + escapeAttr(copy.title) + '"' +
-            (i === 0 ? "" : ' loading="lazy"') + ">" +
+            '" style="--slide-bg:url(&quot;' + heroImg + '&quot;)">' +
+            '<img src="' + heroImg + '" alt="' + escapeAttr(copy.title) + '"' +
+            (i === 0 ? ' fetchpriority="high" loading="eager"' : ' loading="lazy" decoding="async"') + ">" +
             "<figcaption>" + escapeHtml(copy.title) + "</figcaption>" +
             "</figure>"
           );
